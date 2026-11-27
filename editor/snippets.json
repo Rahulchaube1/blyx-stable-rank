@@ -1,0 +1,12 @@
+{
+  "stable_rank": {
+    "prefix": "stable_rank",
+    "body": "stable_rank(${1:items}, ${2:index})",
+    "description": "Stable Rank \u00b7 Return the zero-based ascending rank of one row, breaking ties by its original index. Invalid indices return minus one."
+  },
+  "Import stable_rank": {
+    "prefix": "use_stable_rank",
+    "body": "use vendor::stable_rank::stable_rank;",
+    "description": "Import the installed Stable Rank module"
+  }
+}

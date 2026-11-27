@@ -1,0 +1,28 @@
+{
+  "name": "blyx-stable-rank",
+  "displayName": "Stable Rank for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Return the zero-based ascending rank of one row, breaking ties by its original index. Invalid indices return minus one.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/stable_rank.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-stable-rank.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}
